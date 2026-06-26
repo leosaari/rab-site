@@ -31,6 +31,4 @@ next-env.d.ts
 
 # leftover source material (kept locally, not part of the site repo)
 PROMPT_CLAUDE_CODE.md
-/index.html
-/checkout.html
 [0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f][0-9a-f]-*.png
